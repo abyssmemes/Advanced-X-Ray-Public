@@ -13,6 +13,16 @@
 
 Advanced X-Ray - A complete modding platform for the S.T.A.L.K.E.R. trilogy, based on the X-Ray 1.6 engine. Delivers essential bug fixes from the original engine, enhanced stability, and comprehensive tools for mod creation. Fully supports Shadow of Chernobyl, Clear Sky, and Call of Pripyat.
 
+## AXR SDK
+
+Скачайте [установщик Windows x64](https://github.com/abyssmemes/Advanced-X-Ray-Public/releases/download/axr-sdk-v0.1.1/AXR-SDK-Setup-x64.exe) и откройте **Пуск → AXR SDK**.
+
+Чтобы собрать редактор самостоятельно, скачайте [ветку SDK](https://github.com/abyssmemes/Advanced-X-Ray-Public/tree/sdk/unified-editor) и выполните в её корне:
+
+```powershell
+.\Build-AXR-SDK.cmd
+```
+
 ## Supported games
 
 |Call of Pripyat|Clear Sky|Shadow of Chernobyl|
